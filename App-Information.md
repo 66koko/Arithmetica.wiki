@@ -35,5 +35,6 @@ Team:
 App Website: www.arithmetica.ikolabdev.org (under development)
 AppEmail : arithmetica@ikolabdev.org
 
-
 Arithmetica Team © February 2016
+
+[Arithmetica first step toward -> Math teaching and revision resources for teachers and students in primary/Secondary schools in East and Central Africa comprehensive and easily accessible e-Ressources ] 
